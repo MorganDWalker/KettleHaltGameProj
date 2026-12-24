@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://o3xiyyvnjevp"]
+
+[ext_resource type="Script" uid="uid://dcf1ud1vhil5a" path="res://labs/Hello.cs" id="1_7q6cd"]
+
+[node name="Hello" type="Node" unique_id=1603072002]
+script = ExtResource("1_7q6cd")
